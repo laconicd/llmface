@@ -1,0 +1,10 @@
+[build]
+target = "src/index.html"
+release = true
+minify = "always"
+inject_scripts = false
+
+[[hooks]]
+stage = "post_build"
+command = "nu"
+command_arguments = ["scripts/post_build.nu"]
